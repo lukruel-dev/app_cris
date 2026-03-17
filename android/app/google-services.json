@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "333248751267",
+    "project_id": "habit-tracker-app-a5897",
+    "storage_bucket": "habit-tracker-app-a5897.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:333248751267:android:831583a7d5a4f78dda8116",
+        "android_client_info": {
+          "package_name": "com.example.habit_tracker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "333248751267-9nlgopke5av0banabeb5mlcr3rckvgu3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.habit_tracker",
+            "certificate_hash": "85eeac8a2b0f84647c32dbd1e1be92118c1bb71e"
+          }
+        },
+        {
+          "client_id": "333248751267-sq7iqeli80hlgrpe4cpdf7r7lvp6g0sl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBesvvvfhsaoKUPd1nF2IATS0tyShVM26A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "333248751267-sq7iqeli80hlgrpe4cpdf7r7lvp6g0sl.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "333248751267-av10ii0nvkhro26ep7uh4gq5n2gmsn3j.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.habitTracker"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:333248751267:android:bb62d9130cba512cda8116",
+        "android_client_info": {
+          "package_name": "com.luciano.habitos"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "333248751267-sq7iqeli80hlgrpe4cpdf7r7lvp6g0sl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBesvvvfhsaoKUPd1nF2IATS0tyShVM26A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "333248751267-sq7iqeli80hlgrpe4cpdf7r7lvp6g0sl.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "333248751267-av10ii0nvkhro26ep7uh4gq5n2gmsn3j.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.habitTracker"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,59 @@
+Vamos criar um app para checlist diário, mês a mês, contendo 7 campos para preencher, quais sejam,
+Bebeu quantos litros de água?; Tomou que quantidade de café?; Quantas horas de jejum?; Quantos tempo de exercício?;
+Dormiu quanto?, Quanto tempo antes de dormir deixou de usar as telas? e Qual seu humor hoje?
+
+
+Acho que podemos já deixar as respostas "prontas" em cada campo. Exemplo, Bebeu quantos litros de água? A pessoa clica e abre as opções Menos de 1 litro,
+Mais de 1 litro, Mais de 2 litros, Mais de 3 litros etc.
+O mesmo para as outras opções. E além disso acho que para cada campo poderia haver um espaço "Observação" para a pessoa poder escrever/descrever algo.
+Quanto ao Humor poderíamos colocar coisas como: Feliz, Animado, Calmo, Motivado, Triste, Ansioso, Estressado, Cansado etc.
+
+Mensagens de aviso para lembrar de preencher também seria ótimo.
+
+Vamos seguir para as próximas sugestões, uma por vez. Poderia ser adicionado alguma ideia de gamificação, o que acha? Tipo conquistas como Primeiro passo, Aquecendo,
+Semana completa, Semana perfeita, Dedicado, Consistente, Mestre dos hábitos, Centenário, Campeão, Lendário etc, as quais serão desbloqueadas ao atingir marcos
+como sequências de dias, total de pontos, e semanas perfeitas..
+
+
+Tipo sistema de pontos diários e contador de sequência (streak), badges/medalhas por conquistas (ex: 7 dias seguidos, 30 dias, etc) e
+barra de progresso semanal com metas...
+
+O calendário poderia ser substituído apenas por linha dizendo, por exemplo, "Hoje - Quarta-feira, 18/2/2026 com opção de rolagem para frente e para trás,
+assim ocuparia menos espaço na tela. Mas interessante poder ver calendário mensal para ver histórico completo.
+
+Gráficos mostrando evolução dos hábitos também seria interessante.
+
+Ah, a opção de trocar de tema claro para tema escuro.
+
+
+Prompt Otimizado: Desenvolvimento de App de Checklist de Hábitos (Habit Tracker)
+Objetivo: Criar um aplicativo de checklist diário focado em saúde e bem-estar, com interface moderna, sistema de gamificação e visualização de dados.
+
+1. Estrutura de Dados e Interface de Preenchimento
+O app deve conter 7 campos principais. Cada campo deve possuir opções pré-definidas (dropdown ou seletores) e um campo opcional de "Observações" (texto livre).
+
+Água: [Menos de 1L, 1L a 2L, 2L a 3L, Mais de 3L].
+Café: [Nenhum, 1-2 xícaras, 3-4 xícaras, Mais de 5 xícaras].
+Jejum: [0h, 12h, 14h, 16h, 18h+].
+Exercício: [Nenhum, 15min, 30min, 1h, 1h30+].
+Sono: [Menos de 6h, 6h-7h, 7h-8h, Mais de 8h].
+Higiene do Sono (Sem Telas): [Imediato, 30min antes, 1h antes, 2h+ antes].
+Humor: [Feliz, Animado, Calmo, Motivado, Triste, Ansioso, Estressado, Cansado].
+2. Navegação e Calendário
+Visualização Principal: Exibir o dia atual no formato "Hoje - [Dia da Semana], [Data]" com setas laterais para navegação rápida entre os dias (rolagem horizontal).
+Histórico: Incluir um botão para abrir um calendário mensal completo, permitindo visualizar o status de preenchimento de dias anteriores.
+3. Gamificação e Retenção
+Implementar um sistema de engajamento baseado em:
+
+Pontuação Diária: Cada hábito preenchido soma pontos.
+Streak (Sequência): Contador de dias consecutivos de uso.
+Barra de Progresso: Visualização semanal da meta atingida.
+Badges/Conquistas: Sistema de desbloqueio de medalhas por marcos:
+Primeiro Passo (1º dia), Semana Perfeita (7 dias), Consistente (30 dias), Mestre dos Hábitos (90 dias), Lendário (Sequências longas).
+4. Funcionalidades Adicionais
+Gráficos de Evolução: Uma aba de "Insights" com gráficos de linha ou barras mostrando a evolução de cada hábito ao longo do mês.
+Notificações: Sistema de lembretes diários configuráveis para evitar o esquecimento do preenchimento.
+Temas: Opção de alternância entre Tema Claro (Light Mode) e Tema Escuro (Dark Mode).
+5. Instruções de Design
+O design deve ser limpo, minimalista e intuitivo. Use ícones para cada categoria de hábito e cores suaves para o humor.
+6. Ferramentas que vamos utilizar: vamos usar Flutter, VS Code, Firebase e demais ferramentas necessárias para a produção e publicação do app.
