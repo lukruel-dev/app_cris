@@ -278,7 +278,7 @@ export default function HomePage() {
               <h2 className="text-2xl font-bold tracking-tight text-structure sm:text-3xl">
                 O essencial que sustenta energia, foco e recuperação.
               </h2>
-              <p className="text-sm leading-relaxed text-muted sm:text-base">
+              <p className="text-sm leading-relaxed text-muted sm:text-[1rem] sm:leading-6">
                 Cada pilar foi desenhado com opções rápidas e objetivas para eliminar a
                 fricção do registro diário.
               </p>
@@ -336,7 +336,7 @@ export default function HomePage() {
                   <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-white/10">
                     <Flame className="h-5 w-5 text-cta" />
                   </span>
-                  <h3 className="mt-4 text-base font-bold">
+                  <h3 className="mt-4 text-[1rem] leading-6 font-bold text-on-hero">
                     Bônus de Dia Completo
                   </h3>
                   <p className="mt-1 text-xs leading-relaxed opacity-80">
@@ -368,7 +368,7 @@ export default function HomePage() {
                 <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">
                   Transforme pequenos acertos diários em um histórico impossível de ignorar.
                 </h2>
-                <p className="text-sm leading-relaxed opacity-80 sm:text-base">
+                <p className="text-sm leading-relaxed text-on-hero opacity-80 sm:text-[1rem] sm:leading-6">
                   Acompanhe sua pontuação diária, construa sequências ininterruptas e
                   desbloqueie marcos de consistência de 3, 7, 14 e 30 dias.
                 </p>

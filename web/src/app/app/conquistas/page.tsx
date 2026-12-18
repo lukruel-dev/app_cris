@@ -154,7 +154,7 @@ export default function ConquistasPage() {
               </p>
               <h2 className="mt-1 text-2xl sm:text-3xl font-extrabold tabular-nums">
                 {loading ? "—" : `${unlockedCount} / ${ACHIEVEMENTS.length}`}{" "}
-                <span className="text-base font-medium opacity-80">
+                <span className="text-[1rem] leading-6 font-medium text-on-hero opacity-80">
                   desbloqueadas
                 </span>
               </h2>
