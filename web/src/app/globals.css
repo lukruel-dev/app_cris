@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  /* 60-30-10 Light Mode */
+  --bg-base: #F7F7F5;
+  --fg-structure: #2D3028;
+  --fg-muted: #5C6155;
+  --surface-card: #EFEFEA;
+  --surface-card-hover: #E7E7E0;
+  --surface-hero: #2D3028;
+  --fg-on-hero: #F7F7F5;
+  --border-subtle: rgba(45, 48, 40, 0.12);
+  --cta-primary: #42B9EB;
+  --cta-primary-hover: #2AA6DB;
+  --fg-on-cta: #0A1419;
+  --success: #16A34A;
+}
+
+.dark {
+  /* 60-30-10 Dark Mode */
+  --bg-base: #111312;
+  --fg-structure: #CFE6D1;
+  --fg-muted: #93AC96;
+  --surface-card: rgba(207, 230, 209, 0.06);
+  --surface-card-hover: rgba(207, 230, 209, 0.11);
+  --surface-hero: rgba(207, 230, 209, 0.09);
+  --fg-on-hero: #CFE6D1;
+  --border-subtle: rgba(207, 230, 209, 0.14);
+  --cta-primary: #42B9EB;
+  --cta-primary-hover: #5EC6F2;
+  --fg-on-cta: #091318;
+  --success: #4ADE80;
+}
+
+@theme inline {
+  --color-base: var(--bg-base);
+  --color-structure: var(--fg-structure);
+  --color-muted: var(--fg-muted);
+  --color-card: var(--surface-card);
+  --color-card-hover: var(--surface-card-hover);
+  --color-hero: var(--surface-hero);
+  --color-on-hero: var(--fg-on-hero);
+  --color-subtle: var(--border-subtle);
+  --color-cta: var(--cta-primary);
+  --color-cta-hover: var(--cta-primary-hover);
+  --color-on-cta: var(--fg-on-cta);
+  --color-success: var(--success);
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+}
+
+body {
+  background-color: var(--bg-base);
+  color: var(--fg-structure);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+}
